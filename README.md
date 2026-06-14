@@ -1,0 +1,2 @@
+# Digital-Twin-Inspired-AML-Drug-Response-Prediction-Model
+Explainable Graph Neural Network framework for personalized AML drug response prediction using transcriptomic data and biomedical knowledge graphs. The project integrates GATv2, attention-based explainability, perturbation-based causal validation, and patient-specific mechanistic subgraph analysis for interpretable precision medicine applications.
